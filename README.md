@@ -3,21 +3,19 @@
 
 <!-- ===================== TYPING TEXT ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=5CE1E6&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%26+AI+Builder;Next.js+%7C+Supabase+%7C+OpenAI;Shipping+Real+Products+End-to-End" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=5CE1E6&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%26+AI+Automation+Engineer;Spring+Boot+%7C+React+%7C+Django+%7C+n8n;LLM+Agents%2C+RAG+%26+Voice+AI;Shipping+Real+Products+End-to-End" alt="Typing SVG" />
 </p>
 
 <!-- ===================== ABOUT ===================== -->
 ## 👋🏻 About Me
 
-I'm a **CSE student** and builder focused on shipping complete software — from **multi-tenant SaaS platforms** to **AI automation systems** that run on the channels people actually use.
+I'm a **Computer Science & Engineering student at North South University** and the founder of **[Surge Solutions](https://surgesolutions.io)**, an AI automation agency for SMEs. I build complete software, from **full-stack SaaS** to **AI agents that run in production** on the channels customers already use.
 
-My work focuses on:
+- 🌐 **Full-Stack Development**: Spring Boot, React + TypeScript, Django, Next.js, PostgreSQL
+- 🤖 **AI & Automation**: LLM agents with tools, RAG, realtime voice agents, multimodal pipelines in n8n
+- 🧩 **Engineering Practice**: layered architecture, OOP, migrations, CI, secrets out of code
 
-- 🌐 **Full-Stack Development** — Next.js, Supabase, and production deployment
-- 🤖 **AI & Automation** — chat agents, RAG, and workflow automation
-- 🧩 **Clean Architecture** — layered design, OOP, systems that hold up in production
-
-I like the full arc of a build — data model, architecture, integration plumbing, and the polish at the end.
+I like the full arc of a build: data model, architecture, integrations, and the polish at the end.
 
 <p align="left">
   📫 Reach me — <a href="mailto:faiazfahmid6@gmail.com">Email</a> ·
@@ -30,96 +28,136 @@ I like the full arc of a build — data model, architecture, integration plumbin
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,c,cpp,python,java,javascript,react,tailwind,nodejs,supabase,postgres,figma,git,github,vercel,html,css,vscode&perline=6" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,vite,tailwind,python,django,nextjs,nodejs,postgres,supabase,firebase,c,cpp,js,html,css,git,github,githubactions,vercel,figma,vscode&perline=8" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+  <img src="https://img.shields.io/badge/RAG-1E88E5?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/Meta%20Graph%20API-0866FF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Graph API" />
+  <img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </p>
 
 ---
 
 <!-- ===================== PROJECTS ===================== -->
-## 💻 Projects
+## 💻 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 SME Automation Portal
+### 🛒 OrderBhai
 
 <p>
-  <img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
 
-A **multi-tenant SaaS platform** where small businesses manage AI chatbot services across WhatsApp, Facebook & Instagram. Tenant isolation via row-level security, BDT pricing tiers, and local payments (bKash · Nagad · Rocket).
+An **order-management SaaS for F-commerce sellers**: products, stock, customers, orders, courier slips and reporting, with strict per-shop data isolation. Spring Boot REST API with Flyway migrations, Firebase token auth, a React + TypeScript frontend, CI, and a Render staging blueprint.
 
-[**View Repository →**](https://github.com/Faiaz00/sme-automation-portal)
+[**View Repository →**](https://github.com/Faiaz00/OrderBhai)
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 WhatsApp AI Ordering System
+### ⚡ n8n AI Automation Workflows
 
 <p>
-  <img src="https://img.shields.io/badge/-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <img src="https://img.shields.io/badge/-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make.com" />
-  <img src="https://img.shields.io/badge/-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </p>
 
-An **end-to-end ordering agent** that takes orders in natural language over WhatsApp, confirms them, and writes structured records to a live operations sheet — no app, no friction.
+**Five production automation systems**: a Messenger & Instagram sales agent that understands photos and voice notes, an **OpenAI Realtime voice receptionist** that books Google Meet calls, a **RAG** website chatbot, an LLM highlight-clipping pipeline with human review, and a Telegram seat-alert bot.
 
-[**View Repository →**](https://github.com/Faiaz00/whatsapp-ordering-agent)
+[**View Repository →**](https://github.com/Faiaz00/n8n-automation-workflows)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☕ CineVault
+### 👔 Male Fashion
+
+<p>
+  <img src="https://img.shields.io/badge/-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
+A **full-stack menswear e-commerce store** in Django 5: catalog with variants, cart, checkout, order history, customer profiles and email-verified authentication. Config through environment variables, demo-data seeding, PostgreSQL or SQLite.
+
+[**View Repository →**](https://github.com/Faiaz00/Male-Fashion)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 Mini-IMDb
 
 <p>
   <img src="https://img.shields.io/badge/-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX" />
+  <img src="https://img.shields.io/badge/-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI" />
 </p>
 
-An **IMDb-style movie management desktop app** built in Java 21 with a clean four-layer architecture (model · persistence · service · UI), role-based access control, and serialization-based storage.
+A **JavaFX movie database** built to show clean object-oriented design: abstract domain model, a generic `Repository<T, ID>` layer, services that hold the business rules, and a UI layer with one controller per screen. Maven build checked by GitHub Actions.
 
-[**View Repository →**](https://github.com/Faiaz00/cinevault)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 Multi-Channel Support Agent
-
-<p>
-  <img src="https://img.shields.io/badge/-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-</p>
-
-A **support agent grounded in a business's own knowledge base** that answers questions consistently across channels and escalates cleanly to a human when it can't help.
-
-[**View Repository →**](https://github.com/Faiaz00/support-agent)
+[**View Repository →**](https://github.com/Faiaz00/Mini-IMDb)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🕹️ C Guessing Game
+### 🎯 Guessing Game
 
 <p>
   <img src="https://img.shields.io/badge/-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI" />
 </p>
 
-A **console-based number/box guessing game** written in C. Players hide boxes and try to find their opponent's hidden boxes across a series of rounds. Supports Player vs Player and Player vs Computer, three difficulty levels, and a persistent scoreboard saved to a file.
+A **console hide-and-seek game in C** with Player vs Player and Player vs Computer modes, three difficulty levels, a live ASCII board, validated input and a persistent scoreboard. Builds warning-free on Linux, macOS and Windows.
 
 [**View Repository →**](https://github.com/Faiaz00/Guessing-Game)
 
 </td>
+<td width="50%" valign="top">
+
+### 📚 Fundamentals
+
+<p>
+  <img src="https://img.shields.io/badge/-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+</p>
+
+Learning repositories with runnable examples: **[Java OOP fundamentals](https://github.com/Faiaz00/Java)** organized by topic, and **[JavaScript exercises](https://github.com/Faiaz00/JavaScript-Course)** with a calculator and Rock Paper Scissors.
+
+[**View Repository →**](https://github.com/Faiaz00/JavaScript-Course) · [**Live demo →**](https://faiaz00.github.io/JavaScript-Course/)
+
+</td>
 </tr>
 </table>
+
+---
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+## 🏆 Highlights
+
+- 🚀 **Founder, Surge Solutions**: AI agents and automation deployed for SME clients
+- 🎥 **CyberFrames 2026 finalist** among 177 teams: cybersecurity-awareness film competition by NSU Cybersecurity Center, supported by Google.org
+- 🦟 **TRAPX**: acoustic Aedes-mosquito lure and trap research project, showcased at Tech Transfer Day 2026
 
 ---
 
